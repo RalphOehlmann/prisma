@@ -1,0 +1,32 @@
+RAYTESSA – Polygon abstraction after Lyonel Feininger
+(called "Prisma" up to version 2.1)
+Copyright (c) 2026 Dr. Ralph Oehlmann, Oehlmann-Photography, Strasslach-Dingharting, Germany
+https://www.oehlmann-photography.de
+
+ALL RIGHTS RESERVED. (English translation for information; the German
+version in LICENSE.txt prevails.)
+
+1. This software is protected by copyright. It is not open-source software.
+   Publishing the source code on GitHub serves solely to provide the program
+   and grants no rights to use or modify the source code.
+
+2. Trial version: anyone may use the program free of charge at the published
+   address. Images created with the trial version carry a watermark and are
+   limited to 2400 pixels (long side); they may be used for private and
+   non-commercial purposes provided the watermark is retained.
+
+3. RAYTESSA PRO: by purchasing a personal licence code (including a
+   PRISMA code issued earlier), the licensee obtains a
+   simple, non-transferable, perpetual right to use the program without a
+   watermark. Images created with RAYTESSA PRO belong to the licensee and may
+   also be used commercially. The licence code is personal and must not be
+   passed on.
+
+4. Without the prior written consent of the rights holder it is not permitted
+   to copy, modify, adapt, redistribute or sell the source code in whole or
+   in part or to incorporate it into other software, or to remove or
+   circumvent the watermark, the provenance information in the image files
+   or the licence check.
+
+5. The software is provided without warranty to the extent permitted by law.
+   German law applies.
